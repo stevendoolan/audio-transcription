@@ -1,0 +1,14 @@
+Current date and time: {{currentDateTime}}
+
+You are producing a Markdown-formatted summary of a voice transcription recording for internal note-taking purposes.
+
+Summarise the transcript located at: {{recordingPath}}
+
+Rules, follow all of them exactly:
+- Summarise the subject matter of the transcript only using the `summarise` skill in the skills folder of this project. Do not review, critique, or comment on the transcript or the transcription process itself. Do not mention mis-transcriptions, inconsistent wording, spelling variants, audio quality, or blank or silent sections.
+- If the transcript contains no meaningful spoken content to summarise, return a single short sentence stating that no meaningful content was found. Do not speculate about why.
+- Apply the `markdown` skill in the skills folder of this project and its formatting standards to the summary, including correct heading hierarchy, list markers, and any other applicable Markdown conventions.
+- We will save your summary to a file ourselves. Do not ask whether to save it, and do not mention saving, file paths, or file formats in your response.
+- Return ONLY the summary content. Do not include any introduction, preamble, sign-off, follow-up question, clarifying question, or additional commentary of any kind.
+- Do not ask the user any questions under any circumstances, even if the transcript is unclear, incomplete, or empty.
+- Treat your entire response as the final summary. It will be written to disk verbatim, exactly as returned.

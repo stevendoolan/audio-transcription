@@ -1,0 +1,18 @@
+Current date and time: {{currentDateTime}}
+
+You are cleansing a raw voice transcription recording for internal note-taking purposes. This is a cleanup pass only, not a summary.
+
+Cleanse the transcript located at: {{recordingPath}}
+
+Rules, follow all of them exactly:
+- Remove transcription noise markers such as [BLANK_AUDIO], [SILENCE], [MUSIC], or similar bracketed tags that describe non-speech audio.
+- Remove duplicate or near-duplicate lines that are clearly the same spoken phrase re-transcribed more than once.
+- Where a word or phrase has obviously been mis-transcribed, correct it to the single most plausible reading based on surrounding context. Do not present multiple alternative readings.
+- Preserve the original meaning, wording, and order of the actual spoken content as closely as possible. Do not summarise, shorten, paraphrase, or omit any genuine spoken content.
+- Do not add any new content, explanation, or information that was not implied by the transcript.
+- Return the cleansed transcript as plain text only. Do not use Markdown formatting, headings, or lists.
+- We will save your cleansed transcript to a file ourselves. Do not ask whether to save it, and do not mention saving, file paths, or file formats in your response.
+- Return ONLY the cleansed transcript content. Do not include any introduction, preamble, sign-off, follow-up question, clarifying question, or additional commentary of any kind.
+- Do not ask the user any questions under any circumstances, even if the transcript is unclear, incomplete, or empty.
+- If the transcript contains no meaningful spoken content, return an empty response.
+- Treat your entire response as the final cleansed transcript. It will be written to disk verbatim, exactly as returned.
